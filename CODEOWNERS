@@ -1,0 +1,3 @@
+# Core functionality - changes here should be rare!
+/src/app.py @body-cmd
+/src/backend/database.py @body-cmd
